@@ -1,0 +1,3502 @@
+[
+ {
+  "seed": 41,
+  "sizes": [
+   8000,
+   4000,
+   6000
+  ],
+  "pilot_default_pct": 25.7,
+  "validation": {
+   "Scorecard": {
+    "auc": 0.8761,
+    "log_loss": 0.3709,
+    "brier": 0.1185,
+    "said": [
+     0.0092,
+     0.0293,
+     0.061,
+     0.1076,
+     0.1877,
+     0.3133,
+     0.5118,
+     0.807
+    ],
+    "seen": [
+     0.004,
+     0.02,
+     0.06,
+     0.09,
+     0.222,
+     0.31,
+     0.524,
+     0.79
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.878,
+    "log_loss": 0.3673,
+    "brier": 0.1175,
+    "said": [
+     0.005,
+     0.0184,
+     0.0439,
+     0.0894,
+     0.1758,
+     0.3273,
+     0.5348,
+     0.8232
+    ],
+    "seen": [
+     0.0,
+     0.022,
+     0.052,
+     0.114,
+     0.168,
+     0.348,
+     0.518,
+     0.798
+    ]
+   }
+  },
+  "test_quality": {
+   "Scorecard": {
+    "auc": 0.874,
+    "log_loss": 0.375,
+    "brier": 0.1183,
+    "said": [
+     0.0102,
+     0.032,
+     0.0648,
+     0.1133,
+     0.1885,
+     0.3139,
+     0.5169,
+     0.8026
+    ],
+    "seen": [
+     0.0107,
+     0.036,
+     0.0653,
+     0.0933,
+     0.1747,
+     0.3173,
+     0.56,
+     0.796
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8777,
+    "log_loss": 0.3693,
+    "brier": 0.1172,
+    "said": [
+     0.0056,
+     0.02,
+     0.046,
+     0.0952,
+     0.1792,
+     0.3219,
+     0.538,
+     0.819
+    ],
+    "seen": [
+     0.0053,
+     0.0267,
+     0.0533,
+     0.1173,
+     0.1853,
+     0.3107,
+     0.5413,
+     0.8133
+    ]
+   }
+  },
+  "weights": {
+   "loan_size": 1.343,
+   "misfit": 0.277,
+   "weak_season": 0.115,
+   "buffer": -0.664,
+   "low_days": 0.23,
+   "returns_12m": 0.106,
+   "old_debt": 0.055,
+   "growth": -0.33,
+   "buyer_share": 0.849,
+   "gst_gap": 0.032,
+   "circular": 0.096
+  },
+  "rule": [
+   0.5,
+   0.8,
+   0
+  ],
+  "cutoffs": {
+   "equal": 0.2,
+   "both": 0.2
+  },
+  "most_profitable": {
+   "equal": 0.22,
+   "both": 0.26
+  },
+  "promise_cost_pct": 10.3,
+  "curve": [
+   {
+    "cutoff": 0.04,
+    "equal": 8933258.405615043,
+    "seasonal": 10355583.389208615,
+    "loans_equal": 1725,
+    "loans_seasonal": 1820
+   },
+   {
+    "cutoff": 0.06,
+    "equal": 11598636.273060752,
+    "seasonal": 13115477.466849579,
+    "loans_equal": 2021,
+    "loans_seasonal": 2093
+   },
+   {
+    "cutoff": 0.08,
+    "equal": 13290760.062521534,
+    "seasonal": 14754208.134292718,
+    "loans_equal": 2216,
+    "loans_seasonal": 2275
+   },
+   {
+    "cutoff": 0.1,
+    "equal": 14505111.46894233,
+    "seasonal": 15761421.241718793,
+    "loans_equal": 2350,
+    "loans_seasonal": 2387
+   },
+   {
+    "cutoff": 0.12,
+    "equal": 15493077.260989865,
+    "seasonal": 15856841.115441348,
+    "loans_equal": 2454,
+    "loans_seasonal": 2481
+   },
+   {
+    "cutoff": 0.14,
+    "equal": 16314534.298548952,
+    "seasonal": 16635927.836633762,
+    "loans_equal": 2543,
+    "loans_seasonal": 2562
+   },
+   {
+    "cutoff": 0.16,
+    "equal": 16833887.457753338,
+    "seasonal": 17066305.6478059,
+    "loans_equal": 2613,
+    "loans_seasonal": 2626
+   },
+   {
+    "cutoff": 0.18,
+    "equal": 16979407.17317024,
+    "seasonal": 17011200.669983312,
+    "loans_equal": 2671,
+    "loans_seasonal": 2679
+   },
+   {
+    "cutoff": 0.2,
+    "equal": 17342958.145370804,
+    "seasonal": 17230710.692550555,
+    "loans_equal": 2724,
+    "loans_seasonal": 2733
+   },
+   {
+    "cutoff": 0.22,
+    "equal": 17537004.47303798,
+    "seasonal": 17408636.26304316,
+    "loans_equal": 2767,
+    "loans_seasonal": 2774
+   },
+   {
+    "cutoff": 0.24,
+    "equal": 17154687.6890601,
+    "seasonal": 17244461.789786328,
+    "loans_equal": 2800,
+    "loans_seasonal": 2806
+   },
+   {
+    "cutoff": 0.26,
+    "equal": 17093325.0992797,
+    "seasonal": 17692777.389193267,
+    "loans_equal": 2829,
+    "loans_seasonal": 2833
+   },
+   {
+    "cutoff": 0.28,
+    "equal": 17075057.65211152,
+    "seasonal": 17658195.946933523,
+    "loans_equal": 2861,
+    "loans_seasonal": 2865
+   },
+   {
+    "cutoff": 0.3,
+    "equal": 16720057.042573933,
+    "seasonal": 17295184.324096877,
+    "loans_equal": 2889,
+    "loans_seasonal": 2891
+   },
+   {
+    "cutoff": 0.32,
+    "equal": 16302941.444729079,
+    "seasonal": 16913879.43603474,
+    "loans_equal": 2911,
+    "loans_seasonal": 2912
+   },
+   {
+    "cutoff": 0.34,
+    "equal": 15802346.954590566,
+    "seasonal": 16342483.384500692,
+    "loans_equal": 2937,
+    "loans_seasonal": 2937
+   },
+   {
+    "cutoff": 0.36,
+    "equal": 15522684.102521935,
+    "seasonal": 15822386.599274334,
+    "loans_equal": 2955,
+    "loans_seasonal": 2956
+   },
+   {
+    "cutoff": 0.38,
+    "equal": 15278050.263431717,
+    "seasonal": 15556235.748690527,
+    "loans_equal": 2966,
+    "loans_seasonal": 2967
+   },
+   {
+    "cutoff": 0.4,
+    "equal": 14940503.693905087,
+    "seasonal": 15203861.554911252,
+    "loans_equal": 2983,
+    "loans_seasonal": 2984
+   }
+  ],
+  "test": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 834400000.0,
+     "profit": 18922072.80977443,
+     "defaults": 843,
+     "default_pct": 20.6,
+     "sound_served_pct": 71.3
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2226,
+     "lent": 457715000.0,
+     "profit": 8587649.548086103,
+     "defaults": 584,
+     "default_pct": 26.2,
+     "sound_served_pct": 73.8
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 1876,
+     "lent": 376685000.0,
+     "profit": 10334423.261688326,
+     "defaults": 259,
+     "default_pct": 13.8,
+     "sound_served_pct": 68.8
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4045,
+     "lent": 919625000.0,
+     "profit": 26782976.880996525,
+     "defaults": 491,
+     "default_pct": 12.1,
+     "sound_served_pct": 75.1
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2025,
+     "lent": 434970000.0,
+     "profit": 12953931.217460448,
+     "defaults": 300,
+     "default_pct": 14.8,
+     "sound_served_pct": 73.4
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2020,
+     "lent": 484655000.0,
+     "profit": 13829045.663536074,
+     "defaults": 191,
+     "default_pct": 9.5,
+     "sound_served_pct": 76.8
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4062,
+     "lent": 930425000.0,
+     "profit": 27274650.61327599,
+     "defaults": 468,
+     "default_pct": 11.5,
+     "sound_served_pct": 75.3
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2041,
+     "lent": 445665000.0,
+     "profit": 13439495.547586745,
+     "defaults": 277,
+     "default_pct": 13.6,
+     "sound_served_pct": 73.8
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2021,
+     "lent": 484760000.0,
+     "profit": 13835155.065689242,
+     "defaults": 191,
+     "default_pct": 9.5,
+     "sound_served_pct": 76.9
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4208,
+     "lent": 995975000.0,
+     "profit": 29542482.76746635,
+     "defaults": 475,
+     "default_pct": 11.3,
+     "sound_served_pct": 77.0
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2183,
+     "lent": 510040000.0,
+     "profit": 15652228.380178142,
+     "defaults": 282,
+     "default_pct": 12.9,
+     "sound_served_pct": 76.9
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2025,
+     "lent": 485935000.0,
+     "profit": 13890254.387288209,
+     "defaults": 193,
+     "default_pct": 9.5,
+     "sound_served_pct": 77.0
+    }
+   }
+  },
+  "late_season": {
+   "1 month late": {
+    "loans": 515,
+    "equal_pct": 16.9,
+    "shaped_pct": 13.6,
+    "helped": 30,
+    "hurt": 13
+   },
+   "2 months late": {
+    "loans": 515,
+    "equal_pct": 19.4,
+    "shaped_pct": 22.5,
+    "helped": 12,
+    "hurt": 28
+   },
+   "3 months late": {
+    "loans": 515,
+    "equal_pct": 18.6,
+    "shaped_pct": 27.8,
+    "helped": 5,
+    "hurt": 52
+   }
+  },
+  "same_loan": {
+   "normal": {
+    "all": {
+     "loans": 515,
+     "equal_pct": 14.6,
+     "shaped_pct": 7.8,
+     "helped": 40,
+     "hurt": 5
+    },
+    "spenders": {
+     "loans": 94,
+     "equal_pct": 17.0,
+     "shaped_pct": 7.4,
+     "helped": 10,
+     "hurt": 1
+    },
+    "savers": {
+     "loans": 208,
+     "equal_pct": 8.7,
+     "shaped_pct": 6.7,
+     "helped": 6,
+     "hurt": 2
+    }
+   },
+   "bad_year": {
+    "all": {
+     "loans": 515,
+     "equal_pct": 22.9,
+     "shaped_pct": 12.6,
+     "helped": 60,
+     "hurt": 7
+    },
+    "spenders": {
+     "loans": 94,
+     "equal_pct": 27.7,
+     "shaped_pct": 16.0,
+     "helped": 13,
+     "hurt": 2
+    },
+    "savers": {
+     "loans": 208,
+     "equal_pct": 13.9,
+     "shaped_pct": 10.1,
+     "helped": 10,
+     "hurt": 2
+    }
+   }
+  },
+  "late_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 834400000.0,
+     "profit": 18557478.20721321,
+     "defaults": 902,
+     "default_pct": 22.0,
+     "sound_served_pct": 71.4
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2226,
+     "lent": 457715000.0,
+     "profit": 8034337.948925295,
+     "defaults": 644,
+     "default_pct": 28.9,
+     "sound_served_pct": 73.8
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 1876,
+     "lent": 376685000.0,
+     "profit": 10523140.258287916,
+     "defaults": 258,
+     "default_pct": 13.8,
+     "sound_served_pct": 69.0
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4045,
+     "lent": 919625000.0,
+     "profit": 25928995.530662756,
+     "defaults": 566,
+     "default_pct": 14.0,
+     "sound_served_pct": 75.3
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2025,
+     "lent": 434970000.0,
+     "profit": 12173793.79215021,
+     "defaults": 373,
+     "default_pct": 18.4,
+     "sound_served_pct": 73.5
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2020,
+     "lent": 484655000.0,
+     "profit": 13755201.73851255,
+     "defaults": 193,
+     "default_pct": 9.6,
+     "sound_served_pct": 77.1
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4062,
+     "lent": 930425000.0,
+     "profit": 24141984.611238465,
+     "defaults": 600,
+     "default_pct": 14.8,
+     "sound_served_pct": 75.6
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2041,
+     "lent": 445665000.0,
+     "profit": 10380673.470572747,
+     "defaults": 407,
+     "default_pct": 19.9,
+     "sound_served_pct": 74.0
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2021,
+     "lent": 484760000.0,
+     "profit": 13761311.140665717,
+     "defaults": 193,
+     "default_pct": 9.5,
+     "sound_served_pct": 77.1
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4208,
+     "lent": 995975000.0,
+     "profit": 21204021.86675874,
+     "defaults": 792,
+     "default_pct": 18.8,
+     "sound_served_pct": 77.1
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2183,
+     "lent": 510040000.0,
+     "profit": 7387611.4044940565,
+     "defaults": 597,
+     "default_pct": 27.3,
+     "sound_served_pct": 77.0
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2025,
+     "lent": 485935000.0,
+     "profit": 13816410.462264683,
+     "defaults": 195,
+     "default_pct": 9.6,
+     "sound_served_pct": 77.2
+    }
+   }
+  },
+  "bad_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 834400000.0,
+     "profit": 7954310.738235802,
+     "defaults": 1164,
+     "default_pct": 28.4,
+     "sound_served_pct": 72.6
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2226,
+     "lent": 457715000.0,
+     "profit": 1678301.959097859,
+     "defaults": 791,
+     "default_pct": 35.5,
+     "sound_served_pct": 75.1
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 1876,
+     "lent": 376685000.0,
+     "profit": 6276008.779137943,
+     "defaults": 373,
+     "default_pct": 19.9,
+     "sound_served_pct": 70.1
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4045,
+     "lent": 919625000.0,
+     "profit": 11026873.466536708,
+     "defaults": 844,
+     "default_pct": 20.9,
+     "sound_served_pct": 76.8
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2025,
+     "lent": 434970000.0,
+     "profit": 5801340.0966522675,
+     "defaults": 499,
+     "default_pct": 24.6,
+     "sound_served_pct": 75.2
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2020,
+     "lent": 484655000.0,
+     "profit": 5225533.369884439,
+     "defaults": 345,
+     "default_pct": 17.1,
+     "sound_served_pct": 78.4
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4062,
+     "lent": 930425000.0,
+     "profit": 11125149.457222397,
+     "defaults": 804,
+     "default_pct": 19.8,
+     "sound_served_pct": 77.1
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2041,
+     "lent": 445665000.0,
+     "profit": 5893506.685184788,
+     "defaults": 459,
+     "default_pct": 22.5,
+     "sound_served_pct": 75.7
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2021,
+     "lent": 484760000.0,
+     "profit": 5231642.772037609,
+     "defaults": 345,
+     "default_pct": 17.1,
+     "sound_served_pct": 78.4
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4208,
+     "lent": 995975000.0,
+     "profit": 11748841.781907238,
+     "defaults": 794,
+     "default_pct": 18.9,
+     "sound_served_pct": 78.5
+    },
+    "seasonal": {
+     "applicants": 3158,
+     "loans": 2183,
+     "lent": 510040000.0,
+     "profit": 6453589.324574597,
+     "defaults": 447,
+     "default_pct": 20.5,
+     "sound_served_pct": 78.4
+    },
+    "steady": {
+     "applicants": 2842,
+     "loans": 2025,
+     "lent": 485935000.0,
+     "profit": 5295252.45733264,
+     "defaults": 347,
+     "default_pct": 17.1,
+     "sound_served_pct": 78.5
+    }
+   }
+  }
+ },
+ {
+  "seed": 42,
+  "sizes": [
+   8000,
+   4000,
+   6000
+  ],
+  "pilot_default_pct": 25.0,
+  "validation": {
+   "Scorecard": {
+    "auc": 0.878,
+    "log_loss": 0.3692,
+    "brier": 0.1179,
+    "said": [
+     0.0096,
+     0.0296,
+     0.0609,
+     0.1122,
+     0.1863,
+     0.3075,
+     0.4971,
+     0.8022
+    ],
+    "seen": [
+     0.008,
+     0.016,
+     0.044,
+     0.116,
+     0.204,
+     0.326,
+     0.524,
+     0.806
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8845,
+    "log_loss": 0.3605,
+    "brier": 0.1154,
+    "said": [
+     0.0065,
+     0.0213,
+     0.047,
+     0.0946,
+     0.1823,
+     0.3121,
+     0.5119,
+     0.8278
+    ],
+    "seen": [
+     0.008,
+     0.006,
+     0.044,
+     0.108,
+     0.218,
+     0.324,
+     0.526,
+     0.81
+    ]
+   }
+  },
+  "test_quality": {
+   "Scorecard": {
+    "auc": 0.8665,
+    "log_loss": 0.3815,
+    "brier": 0.1217,
+    "said": [
+     0.0098,
+     0.031,
+     0.0623,
+     0.1122,
+     0.1896,
+     0.3131,
+     0.5071,
+     0.7955
+    ],
+    "seen": [
+     0.0067,
+     0.0267,
+     0.0827,
+     0.112,
+     0.1933,
+     0.3267,
+     0.5293,
+     0.7773
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8718,
+    "log_loss": 0.375,
+    "brier": 0.1194,
+    "said": [
+     0.0066,
+     0.0221,
+     0.0492,
+     0.0988,
+     0.1842,
+     0.316,
+     0.5247,
+     0.8186
+    ],
+    "seen": [
+     0.0027,
+     0.036,
+     0.0627,
+     0.1147,
+     0.1827,
+     0.3347,
+     0.5133,
+     0.808
+    ]
+   }
+  },
+  "weights": {
+   "loan_size": 1.399,
+   "misfit": 0.287,
+   "weak_season": 0.216,
+   "buffer": -0.629,
+   "low_days": 0.178,
+   "returns_12m": 0.171,
+   "old_debt": 0.007,
+   "growth": -0.28,
+   "buyer_share": 0.852,
+   "gst_gap": 0.103,
+   "circular": 0.053
+  },
+  "rule": [
+   0.5,
+   0.8,
+   0
+  ],
+  "cutoffs": {
+   "equal": 0.16,
+   "both": 0.14
+  },
+  "most_profitable": {
+   "equal": 0.18,
+   "both": 0.18
+  },
+  "promise_cost_pct": 8.0,
+  "curve": [
+   {
+    "cutoff": 0.04,
+    "equal": 9467975.663224533,
+    "seasonal": 10631766.387931442,
+    "loans_equal": 1702,
+    "loans_seasonal": 1792
+   },
+   {
+    "cutoff": 0.06,
+    "equal": 12247676.244104613,
+    "seasonal": 13481671.830233585,
+    "loans_equal": 2022,
+    "loans_seasonal": 2083
+   },
+   {
+    "cutoff": 0.08,
+    "equal": 14341305.165518142,
+    "seasonal": 15647747.12659223,
+    "loans_equal": 2218,
+    "loans_seasonal": 2266
+   },
+   {
+    "cutoff": 0.1,
+    "equal": 15672531.406423144,
+    "seasonal": 16886660.361867964,
+    "loans_equal": 2353,
+    "loans_seasonal": 2390
+   },
+   {
+    "cutoff": 0.12,
+    "equal": 16598220.929120276,
+    "seasonal": 17944609.399531484,
+    "loans_equal": 2460,
+    "loans_seasonal": 2492
+   },
+   {
+    "cutoff": 0.14,
+    "equal": 17405478.05514067,
+    "seasonal": 18623194.39148148,
+    "loans_equal": 2536,
+    "loans_seasonal": 2563
+   },
+   {
+    "cutoff": 0.16,
+    "equal": 17884316.566225857,
+    "seasonal": 19020179.822778933,
+    "loans_equal": 2608,
+    "loans_seasonal": 2630
+   },
+   {
+    "cutoff": 0.18,
+    "equal": 18164585.558608353,
+    "seasonal": 19164513.761165753,
+    "loans_equal": 2665,
+    "loans_seasonal": 2681
+   },
+   {
+    "cutoff": 0.2,
+    "equal": 17771114.595086694,
+    "seasonal": 18780802.0152599,
+    "loans_equal": 2717,
+    "loans_seasonal": 2731
+   },
+   {
+    "cutoff": 0.22,
+    "equal": 17790971.82962117,
+    "seasonal": 18752166.113234773,
+    "loans_equal": 2753,
+    "loans_seasonal": 2761
+   },
+   {
+    "cutoff": 0.24,
+    "equal": 17976062.635150146,
+    "seasonal": 18925945.784497775,
+    "loans_equal": 2787,
+    "loans_seasonal": 2791
+   },
+   {
+    "cutoff": 0.26,
+    "equal": 17828531.339645322,
+    "seasonal": 18628138.770769525,
+    "loans_equal": 2810,
+    "loans_seasonal": 2814
+   },
+   {
+    "cutoff": 0.28,
+    "equal": 17763475.210424077,
+    "seasonal": 18566758.984564483,
+    "loans_equal": 2836,
+    "loans_seasonal": 2837
+   },
+   {
+    "cutoff": 0.3,
+    "equal": 17520820.277309224,
+    "seasonal": 18276157.61343372,
+    "loans_equal": 2861,
+    "loans_seasonal": 2861
+   },
+   {
+    "cutoff": 0.32,
+    "equal": 17378480.510012366,
+    "seasonal": 18102941.884731896,
+    "loans_equal": 2883,
+    "loans_seasonal": 2884
+   },
+   {
+    "cutoff": 0.34,
+    "equal": 16857762.06355805,
+    "seasonal": 17400969.75013521,
+    "loans_equal": 2898,
+    "loans_seasonal": 2899
+   },
+   {
+    "cutoff": 0.36,
+    "equal": 16467145.228100222,
+    "seasonal": 16994580.01997467,
+    "loans_equal": 2914,
+    "loans_seasonal": 2915
+   },
+   {
+    "cutoff": 0.38,
+    "equal": 16322989.101206884,
+    "seasonal": 16808115.80041471,
+    "loans_equal": 2930,
+    "loans_seasonal": 2931
+   },
+   {
+    "cutoff": 0.4,
+    "equal": 16088165.678930355,
+    "seasonal": 16473940.946474206,
+    "loans_equal": 2947,
+    "loans_seasonal": 2948
+   }
+  ],
+  "test": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4046,
+     "lent": 800655000.0,
+     "profit": 17336646.742618777,
+     "defaults": 789,
+     "default_pct": 19.5,
+     "sound_served_pct": 70.7
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2118,
+     "lent": 422310000.0,
+     "profit": 7075889.279557219,
+     "defaults": 521,
+     "default_pct": 24.6,
+     "sound_served_pct": 71.9
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1928,
+     "lent": 378345000.0,
+     "profit": 10260757.463061562,
+     "defaults": 268,
+     "default_pct": 13.9,
+     "sound_served_pct": 69.6
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3844,
+     "lent": 814320000.0,
+     "profit": 23738562.2129709,
+     "defaults": 418,
+     "default_pct": 10.9,
+     "sound_served_pct": 72.1
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1869,
+     "lent": 365040000.0,
+     "profit": 10222977.669585573,
+     "defaults": 244,
+     "default_pct": 13.1,
+     "sound_served_pct": 69.4
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1975,
+     "lent": 449280000.0,
+     "profit": 13515584.54338533,
+     "defaults": 174,
+     "default_pct": 8.8,
+     "sound_served_pct": 74.7
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3771,
+     "lent": 789170000.0,
+     "profit": 24176125.688091576,
+     "defaults": 347,
+     "default_pct": 9.2,
+     "sound_served_pct": 71.1
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1830,
+     "lent": 358365000.0,
+     "profit": 10769950.993211847,
+     "defaults": 198,
+     "default_pct": 10.8,
+     "sound_served_pct": 68.3
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1941,
+     "lent": 430805000.0,
+     "profit": 13406174.69487973,
+     "defaults": 149,
+     "default_pct": 7.7,
+     "sound_served_pct": 73.7
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3964,
+     "lent": 849905000.0,
+     "profit": 26038657.752180047,
+     "defaults": 345,
+     "default_pct": 8.7,
+     "sound_served_pct": 73.8
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2020,
+     "lent": 418510000.0,
+     "profit": 12606774.608366909,
+     "defaults": 196,
+     "default_pct": 9.7,
+     "sound_served_pct": 73.8
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1944,
+     "lent": 431395000.0,
+     "profit": 13431883.143813143,
+     "defaults": 149,
+     "default_pct": 7.7,
+     "sound_served_pct": 73.8
+    }
+   }
+  },
+  "late_season": {
+   "1 month late": {
+    "loans": 623,
+    "equal_pct": 14.1,
+    "shaped_pct": 13.2,
+    "helped": 29,
+    "hurt": 23
+   },
+   "2 months late": {
+    "loans": 623,
+    "equal_pct": 16.7,
+    "shaped_pct": 21.8,
+    "helped": 12,
+    "hurt": 44
+   },
+   "3 months late": {
+    "loans": 623,
+    "equal_pct": 18.0,
+    "shaped_pct": 27.0,
+    "helped": 7,
+    "hurt": 63
+   }
+  },
+  "same_loan": {
+   "normal": {
+    "all": {
+     "loans": 623,
+     "equal_pct": 12.5,
+     "shaped_pct": 6.9,
+     "helped": 44,
+     "hurt": 9
+    },
+    "spenders": {
+     "loans": 140,
+     "equal_pct": 17.9,
+     "shaped_pct": 8.6,
+     "helped": 16,
+     "hurt": 3
+    },
+    "savers": {
+     "loans": 223,
+     "equal_pct": 5.8,
+     "shaped_pct": 5.4,
+     "helped": 4,
+     "hurt": 3
+    }
+   },
+   "bad_year": {
+    "all": {
+     "loans": 623,
+     "equal_pct": 22.5,
+     "shaped_pct": 12.4,
+     "helped": 71,
+     "hurt": 8
+    },
+    "spenders": {
+     "loans": 140,
+     "equal_pct": 27.9,
+     "shaped_pct": 15.0,
+     "helped": 20,
+     "hurt": 2
+    },
+    "savers": {
+     "loans": 223,
+     "equal_pct": 14.8,
+     "shaped_pct": 8.1,
+     "helped": 18,
+     "hurt": 3
+    }
+   }
+  },
+  "late_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4046,
+     "lent": 800655000.0,
+     "profit": 17537784.08199983,
+     "defaults": 853,
+     "default_pct": 21.1,
+     "sound_served_pct": 70.5
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2118,
+     "lent": 422310000.0,
+     "profit": 7167832.952470088,
+     "defaults": 587,
+     "default_pct": 27.7,
+     "sound_served_pct": 71.6
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1928,
+     "lent": 378345000.0,
+     "profit": 10369951.129529743,
+     "defaults": 266,
+     "default_pct": 13.8,
+     "sound_served_pct": 69.4
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3844,
+     "lent": 814320000.0,
+     "profit": 24123752.67005369,
+     "defaults": 477,
+     "default_pct": 12.4,
+     "sound_served_pct": 72.2
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1869,
+     "lent": 365040000.0,
+     "profit": 10433965.382836148,
+     "defaults": 304,
+     "default_pct": 16.3,
+     "sound_served_pct": 69.8
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1975,
+     "lent": 449280000.0,
+     "profit": 13689787.287217543,
+     "defaults": 173,
+     "default_pct": 8.8,
+     "sound_served_pct": 74.5
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3771,
+     "lent": 789170000.0,
+     "profit": 20965225.971324455,
+     "defaults": 475,
+     "default_pct": 12.6,
+     "sound_served_pct": 71.2
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1830,
+     "lent": 358365000.0,
+     "profit": 7332167.427330023,
+     "defaults": 319,
+     "default_pct": 17.4,
+     "sound_served_pct": 68.7
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1941,
+     "lent": 430805000.0,
+     "profit": 13633058.543994432,
+     "defaults": 156,
+     "default_pct": 8.0,
+     "sound_served_pct": 73.6
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3964,
+     "lent": 849905000.0,
+     "profit": 19613471.243810505,
+     "defaults": 636,
+     "default_pct": 16.0,
+     "sound_served_pct": 73.8
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2020,
+     "lent": 418510000.0,
+     "profit": 5954704.250882657,
+     "defaults": 480,
+     "default_pct": 23.8,
+     "sound_served_pct": 73.8
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1944,
+     "lent": 431395000.0,
+     "profit": 13658766.992927846,
+     "defaults": 156,
+     "default_pct": 8.0,
+     "sound_served_pct": 73.7
+    }
+   }
+  },
+  "bad_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4046,
+     "lent": 800655000.0,
+     "profit": 5673210.407003937,
+     "defaults": 1104,
+     "default_pct": 27.3,
+     "sound_served_pct": 72.4
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2118,
+     "lent": 422310000.0,
+     "profit": 412040.48157320695,
+     "defaults": 709,
+     "default_pct": 33.5,
+     "sound_served_pct": 73.6
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1928,
+     "lent": 378345000.0,
+     "profit": 5261169.92543073,
+     "defaults": 395,
+     "default_pct": 20.5,
+     "sound_served_pct": 71.2
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3844,
+     "lent": 814320000.0,
+     "profit": 9677965.548109233,
+     "defaults": 738,
+     "default_pct": 19.2,
+     "sound_served_pct": 74.1
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1869,
+     "lent": 365040000.0,
+     "profit": 5395201.688150955,
+     "defaults": 403,
+     "default_pct": 21.6,
+     "sound_served_pct": 71.9
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1975,
+     "lent": 449280000.0,
+     "profit": 4282763.859958279,
+     "defaults": 335,
+     "default_pct": 17.0,
+     "sound_served_pct": 76.2
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3771,
+     "lent": 789170000.0,
+     "profit": 10169518.951465527,
+     "defaults": 640,
+     "default_pct": 17.0,
+     "sound_served_pct": 73.3
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 1830,
+     "lent": 358365000.0,
+     "profit": 4934577.42214685,
+     "defaults": 336,
+     "default_pct": 18.4,
+     "sound_served_pct": 71.0
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1941,
+     "lent": 430805000.0,
+     "profit": 5234941.529318677,
+     "defaults": 304,
+     "default_pct": 15.7,
+     "sound_served_pct": 75.4
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3964,
+     "lent": 849905000.0,
+     "profit": 11811077.458466616,
+     "defaults": 628,
+     "default_pct": 15.8,
+     "sound_served_pct": 75.8
+    },
+    "seasonal": {
+     "applicants": 3141,
+     "loans": 2020,
+     "lent": 418510000.0,
+     "profit": 6550427.480214527,
+     "defaults": 324,
+     "default_pct": 16.0,
+     "sound_served_pct": 76.0
+    },
+    "steady": {
+     "applicants": 2859,
+     "loans": 1944,
+     "lent": 431395000.0,
+     "profit": 5260649.9782520905,
+     "defaults": 304,
+     "default_pct": 15.6,
+     "sound_served_pct": 75.5
+    }
+   }
+  }
+ },
+ {
+  "seed": 43,
+  "sizes": [
+   8000,
+   4000,
+   6000
+  ],
+  "pilot_default_pct": 26.4,
+  "validation": {
+   "Scorecard": {
+    "auc": 0.8727,
+    "log_loss": 0.3728,
+    "brier": 0.1182,
+    "said": [
+     0.0123,
+     0.0372,
+     0.0736,
+     0.1271,
+     0.209,
+     0.3386,
+     0.5296,
+     0.8121
+    ],
+    "seen": [
+     0.004,
+     0.036,
+     0.048,
+     0.124,
+     0.186,
+     0.3,
+     0.516,
+     0.818
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8788,
+    "log_loss": 0.3651,
+    "brier": 0.1164,
+    "said": [
+     0.007,
+     0.025,
+     0.0565,
+     0.1103,
+     0.1972,
+     0.3364,
+     0.5514,
+     0.8434
+    ],
+    "seen": [
+     0.004,
+     0.0259,
+     0.0481,
+     0.098,
+     0.212,
+     0.32,
+     0.51,
+     0.814
+    ]
+   }
+  },
+  "test_quality": {
+   "Scorecard": {
+    "auc": 0.8725,
+    "log_loss": 0.3809,
+    "brier": 0.1212,
+    "said": [
+     0.0124,
+     0.0361,
+     0.0705,
+     0.1226,
+     0.2038,
+     0.3278,
+     0.5152,
+     0.8016
+    ],
+    "seen": [
+     0.0067,
+     0.0293,
+     0.072,
+     0.116,
+     0.2013,
+     0.3373,
+     0.5413,
+     0.82
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8769,
+    "log_loss": 0.3738,
+    "brier": 0.1189,
+    "said": [
+     0.0068,
+     0.0241,
+     0.0541,
+     0.1086,
+     0.1937,
+     0.3282,
+     0.5307,
+     0.8344
+    ],
+    "seen": [
+     0.0067,
+     0.0293,
+     0.0573,
+     0.1133,
+     0.204,
+     0.3373,
+     0.5453,
+     0.8307
+    ]
+   }
+  },
+  "weights": {
+   "loan_size": 1.339,
+   "misfit": 0.267,
+   "weak_season": 0.16,
+   "buffer": -0.567,
+   "low_days": 0.313,
+   "returns_12m": 0.039,
+   "old_debt": 0.093,
+   "growth": -0.28,
+   "buyer_share": 0.768,
+   "gst_gap": 0.013,
+   "circular": 0.087
+  },
+  "rule": [
+   0.5,
+   0.8,
+   0
+  ],
+  "cutoffs": {
+   "equal": 0.2,
+   "both": 0.18
+  },
+  "most_profitable": {
+   "equal": 0.24,
+   "both": 0.2
+  },
+  "promise_cost_pct": 7.2,
+  "curve": [
+   {
+    "cutoff": 0.04,
+    "equal": 8206773.8305558935,
+    "seasonal": 9395136.406169087,
+    "loans_equal": 1564,
+    "loans_seasonal": 1664
+   },
+   {
+    "cutoff": 0.06,
+    "equal": 11092317.025422828,
+    "seasonal": 12476645.055986673,
+    "loans_equal": 1907,
+    "loans_seasonal": 1987
+   },
+   {
+    "cutoff": 0.08,
+    "equal": 13452563.290272925,
+    "seasonal": 14719040.270820387,
+    "loans_equal": 2112,
+    "loans_seasonal": 2172
+   },
+   {
+    "cutoff": 0.1,
+    "equal": 15082437.696994314,
+    "seasonal": 16191479.481620505,
+    "loans_equal": 2250,
+    "loans_seasonal": 2295
+   },
+   {
+    "cutoff": 0.12,
+    "equal": 15999969.194322735,
+    "seasonal": 16966855.0880231,
+    "loans_equal": 2357,
+    "loans_seasonal": 2391
+   },
+   {
+    "cutoff": 0.14,
+    "equal": 16449723.961709697,
+    "seasonal": 17331273.625624478,
+    "loans_equal": 2447,
+    "loans_seasonal": 2472
+   },
+   {
+    "cutoff": 0.16,
+    "equal": 17069392.588738017,
+    "seasonal": 17772386.23429852,
+    "loans_equal": 2520,
+    "loans_seasonal": 2537
+   },
+   {
+    "cutoff": 0.18,
+    "equal": 17557224.21557681,
+    "seasonal": 18181308.664412618,
+    "loans_equal": 2587,
+    "loans_seasonal": 2599
+   },
+   {
+    "cutoff": 0.2,
+    "equal": 17869147.332441438,
+    "seasonal": 18432571.001067877,
+    "loans_equal": 2640,
+    "loans_seasonal": 2651
+   },
+   {
+    "cutoff": 0.22,
+    "equal": 18071015.640151326,
+    "seasonal": 18364127.62912914,
+    "loans_equal": 2692,
+    "loans_seasonal": 2703
+   },
+   {
+    "cutoff": 0.24,
+    "equal": 18281781.34207927,
+    "seasonal": 18381523.626915462,
+    "loans_equal": 2728,
+    "loans_seasonal": 2736
+   },
+   {
+    "cutoff": 0.26,
+    "equal": 18148701.840656467,
+    "seasonal": 18325584.29954688,
+    "loans_equal": 2764,
+    "loans_seasonal": 2769
+   },
+   {
+    "cutoff": 0.28,
+    "equal": 18259919.16117727,
+    "seasonal": 18353687.50266529,
+    "loans_equal": 2793,
+    "loans_seasonal": 2797
+   },
+   {
+    "cutoff": 0.3,
+    "equal": 18066984.78556473,
+    "seasonal": 18190316.286657125,
+    "loans_equal": 2824,
+    "loans_seasonal": 2828
+   },
+   {
+    "cutoff": 0.32,
+    "equal": 17594142.703468934,
+    "seasonal": 17850566.180487853,
+    "loans_equal": 2851,
+    "loans_seasonal": 2854
+   },
+   {
+    "cutoff": 0.34,
+    "equal": 17557103.637826294,
+    "seasonal": 17802937.380585507,
+    "loans_equal": 2881,
+    "loans_seasonal": 2883
+   },
+   {
+    "cutoff": 0.36,
+    "equal": 17186377.430517297,
+    "seasonal": 17366870.23327424,
+    "loans_equal": 2902,
+    "loans_seasonal": 2904
+   },
+   {
+    "cutoff": 0.38,
+    "equal": 17153930.477658328,
+    "seasonal": 17337627.30006694,
+    "loans_equal": 2918,
+    "loans_seasonal": 2919
+   },
+   {
+    "cutoff": 0.4,
+    "equal": 16883127.174951598,
+    "seasonal": 16956939.3378347,
+    "loans_equal": 2938,
+    "loans_seasonal": 2939
+   }
+  ],
+  "test": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4087,
+     "lent": 833935000.0,
+     "profit": 16779924.89225824,
+     "defaults": 839,
+     "default_pct": 20.5,
+     "sound_served_pct": 71.5
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2135,
+     "lent": 437380000.0,
+     "profit": 6750451.7621264085,
+     "defaults": 575,
+     "default_pct": 26.9,
+     "sound_served_pct": 73.0
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 1952,
+     "lent": 396555000.0,
+     "profit": 10029473.13013183,
+     "defaults": 264,
+     "default_pct": 13.5,
+     "sound_served_pct": 70.1
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4029,
+     "lent": 900545000.0,
+     "profit": 25230495.741499532,
+     "defaults": 489,
+     "default_pct": 12.1,
+     "sound_served_pct": 75.5
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1941,
+     "lent": 397830000.0,
+     "profit": 10824856.05435407,
+     "defaults": 291,
+     "default_pct": 15.0,
+     "sound_served_pct": 72.4
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2088,
+     "lent": 502715000.0,
+     "profit": 14405639.68714546,
+     "defaults": 198,
+     "default_pct": 9.5,
+     "sound_served_pct": 78.3
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3967,
+     "lent": 881310000.0,
+     "profit": 26117647.556994066,
+     "defaults": 422,
+     "default_pct": 10.6,
+     "sound_served_pct": 74.5
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1909,
+     "lent": 394050000.0,
+     "profit": 11585411.20828839,
+     "defaults": 244,
+     "default_pct": 12.8,
+     "sound_served_pct": 71.3
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2058,
+     "lent": 487260000.0,
+     "profit": 14532236.348705674,
+     "defaults": 178,
+     "default_pct": 8.6,
+     "sound_served_pct": 77.5
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4108,
+     "lent": 937770000.0,
+     "profit": 28087605.0721109,
+     "defaults": 426,
+     "default_pct": 10.4,
+     "sound_served_pct": 76.2
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2047,
+     "lent": 449830000.0,
+     "profit": 13515790.912195444,
+     "defaults": 248,
+     "default_pct": 12.1,
+     "sound_served_pct": 74.8
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2061,
+     "lent": 487940000.0,
+     "profit": 14571814.159915457,
+     "defaults": 178,
+     "default_pct": 8.6,
+     "sound_served_pct": 77.6
+    }
+   }
+  },
+  "late_season": {
+   "1 month late": {
+    "loans": 575,
+    "equal_pct": 16.2,
+    "shaped_pct": 14.3,
+    "helped": 25,
+    "hurt": 14
+   },
+   "2 months late": {
+    "loans": 575,
+    "equal_pct": 17.7,
+    "shaped_pct": 19.5,
+    "helped": 20,
+    "hurt": 30
+   },
+   "3 months late": {
+    "loans": 575,
+    "equal_pct": 17.4,
+    "shaped_pct": 25.4,
+    "helped": 8,
+    "hurt": 54
+   }
+  },
+  "same_loan": {
+   "normal": {
+    "all": {
+     "loans": 575,
+     "equal_pct": 14.1,
+     "shaped_pct": 7.0,
+     "helped": 48,
+     "hurt": 7
+    },
+    "spenders": {
+     "loans": 106,
+     "equal_pct": 26.4,
+     "shaped_pct": 13.2,
+     "helped": 18,
+     "hurt": 4
+    },
+    "savers": {
+     "loans": 240,
+     "equal_pct": 4.6,
+     "shaped_pct": 3.8,
+     "helped": 3,
+     "hurt": 1
+    }
+   },
+   "bad_year": {
+    "all": {
+     "loans": 575,
+     "equal_pct": 20.2,
+     "shaped_pct": 11.3,
+     "helped": 58,
+     "hurt": 7
+    },
+    "spenders": {
+     "loans": 106,
+     "equal_pct": 37.7,
+     "shaped_pct": 23.6,
+     "helped": 18,
+     "hurt": 3
+    },
+    "savers": {
+     "loans": 240,
+     "equal_pct": 7.9,
+     "shaped_pct": 5.4,
+     "helped": 9,
+     "hurt": 3
+    }
+   }
+  },
+  "late_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4087,
+     "lent": 833935000.0,
+     "profit": 16823702.117905647,
+     "defaults": 885,
+     "default_pct": 21.7,
+     "sound_served_pct": 71.5
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2135,
+     "lent": 437380000.0,
+     "profit": 6777397.392464314,
+     "defaults": 619,
+     "default_pct": 29.0,
+     "sound_served_pct": 73.0
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 1952,
+     "lent": 396555000.0,
+     "profit": 10046304.725441337,
+     "defaults": 266,
+     "default_pct": 13.6,
+     "sound_served_pct": 70.1
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4029,
+     "lent": 900545000.0,
+     "profit": 24762695.822442036,
+     "defaults": 566,
+     "default_pct": 14.0,
+     "sound_served_pct": 75.2
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1941,
+     "lent": 397830000.0,
+     "profit": 10206319.710526261,
+     "defaults": 359,
+     "default_pct": 18.5,
+     "sound_served_pct": 71.8
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2088,
+     "lent": 502715000.0,
+     "profit": 14556376.111915775,
+     "defaults": 207,
+     "default_pct": 9.9,
+     "sound_served_pct": 78.4
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3967,
+     "lent": 881310000.0,
+     "profit": 22326184.06829141,
+     "defaults": 550,
+     "default_pct": 13.9,
+     "sound_served_pct": 74.2
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1909,
+     "lent": 394050000.0,
+     "profit": 7626873.865898949,
+     "defaults": 363,
+     "default_pct": 19.0,
+     "sound_served_pct": 70.5
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2058,
+     "lent": 487260000.0,
+     "profit": 14699310.202392465,
+     "defaults": 187,
+     "default_pct": 9.1,
+     "sound_served_pct": 77.7
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4108,
+     "lent": 937770000.0,
+     "profit": 20324554.999903902,
+     "defaults": 695,
+     "default_pct": 16.9,
+     "sound_served_pct": 76.0
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2047,
+     "lent": 449830000.0,
+     "profit": 5592350.925795096,
+     "defaults": 508,
+     "default_pct": 24.8,
+     "sound_served_pct": 74.2
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2061,
+     "lent": 487940000.0,
+     "profit": 14732204.074108804,
+     "defaults": 187,
+     "default_pct": 9.1,
+     "sound_served_pct": 77.7
+    }
+   }
+  },
+  "bad_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4087,
+     "lent": 833935000.0,
+     "profit": 5737886.253275823,
+     "defaults": 1101,
+     "default_pct": 26.9,
+     "sound_served_pct": 73.0
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2135,
+     "lent": 437380000.0,
+     "profit": -149700.87406162382,
+     "defaults": 733,
+     "default_pct": 34.3,
+     "sound_served_pct": 74.3
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 1952,
+     "lent": 396555000.0,
+     "profit": 5887587.127337446,
+     "defaults": 368,
+     "default_pct": 18.9,
+     "sound_served_pct": 71.8
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4029,
+     "lent": 900545000.0,
+     "profit": 10712369.865638431,
+     "defaults": 804,
+     "default_pct": 20.0,
+     "sound_served_pct": 77.1
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1941,
+     "lent": 397830000.0,
+     "profit": 4810840.903626703,
+     "defaults": 456,
+     "default_pct": 23.5,
+     "sound_served_pct": 74.3
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2088,
+     "lent": 502715000.0,
+     "profit": 5901528.962011728,
+     "defaults": 348,
+     "default_pct": 16.7,
+     "sound_served_pct": 79.7
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3967,
+     "lent": 881310000.0,
+     "profit": 12937781.301720563,
+     "defaults": 720,
+     "default_pct": 18.1,
+     "sound_served_pct": 76.2
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 1909,
+     "lent": 394050000.0,
+     "profit": 6106877.729850698,
+     "defaults": 395,
+     "default_pct": 20.7,
+     "sound_served_pct": 73.1
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2058,
+     "lent": 487260000.0,
+     "profit": 6830903.571869867,
+     "defaults": 325,
+     "default_pct": 15.8,
+     "sound_served_pct": 79.1
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4108,
+     "lent": 937770000.0,
+     "profit": 14282523.135189053,
+     "defaults": 721,
+     "default_pct": 17.6,
+     "sound_served_pct": 77.8
+    },
+    "seasonal": {
+     "applicants": 3086,
+     "loans": 2047,
+     "lent": 449830000.0,
+     "profit": 7396933.783316303,
+     "defaults": 395,
+     "default_pct": 19.3,
+     "sound_served_pct": 76.4
+    },
+    "steady": {
+     "applicants": 2914,
+     "loans": 2061,
+     "lent": 487940000.0,
+     "profit": 6885589.35187275,
+     "defaults": 326,
+     "default_pct": 15.8,
+     "sound_served_pct": 79.1
+    }
+   }
+  }
+ },
+ {
+  "seed": 44,
+  "sizes": [
+   8000,
+   4000,
+   6000
+  ],
+  "pilot_default_pct": 25.5,
+  "validation": {
+   "Scorecard": {
+    "auc": 0.8655,
+    "log_loss": 0.3807,
+    "brier": 0.122,
+    "said": [
+     0.0105,
+     0.0317,
+     0.0665,
+     0.1182,
+     0.1988,
+     0.319,
+     0.5105,
+     0.8006
+    ],
+    "seen": [
+     0.014,
+     0.016,
+     0.066,
+     0.1,
+     0.194,
+     0.326,
+     0.518,
+     0.758
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8722,
+    "log_loss": 0.3718,
+    "brier": 0.1193,
+    "said": [
+     0.0057,
+     0.0209,
+     0.0501,
+     0.0998,
+     0.1847,
+     0.3268,
+     0.543,
+     0.8285
+    ],
+    "seen": [
+     0.006,
+     0.018,
+     0.056,
+     0.094,
+     0.218,
+     0.324,
+     0.494,
+     0.782
+    ]
+   }
+  },
+  "test_quality": {
+   "Scorecard": {
+    "auc": 0.877,
+    "log_loss": 0.3713,
+    "brier": 0.1175,
+    "said": [
+     0.0101,
+     0.0323,
+     0.0661,
+     0.1176,
+     0.1957,
+     0.3171,
+     0.5206,
+     0.8096
+    ],
+    "seen": [
+     0.0093,
+     0.028,
+     0.0613,
+     0.0907,
+     0.1893,
+     0.32,
+     0.5507,
+     0.8027
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8814,
+    "log_loss": 0.3642,
+    "brier": 0.1154,
+    "said": [
+     0.0063,
+     0.0227,
+     0.05,
+     0.0989,
+     0.1805,
+     0.3148,
+     0.5425,
+     0.8322
+    ],
+    "seen": [
+     0.0093,
+     0.0187,
+     0.056,
+     0.1013,
+     0.184,
+     0.3107,
+     0.564,
+     0.808
+    ]
+   }
+  },
+  "weights": {
+   "loan_size": 1.301,
+   "misfit": 0.323,
+   "weak_season": 0.157,
+   "buffer": -0.701,
+   "low_days": 0.282,
+   "returns_12m": 0.113,
+   "old_debt": 0.066,
+   "growth": -0.361,
+   "buyer_share": 0.841,
+   "gst_gap": 0.079,
+   "circular": 0.074
+  },
+  "rule": [
+   0.5,
+   0.8,
+   0.3
+  ],
+  "cutoffs": {
+   "equal": 0.18,
+   "both": 0.16
+  },
+  "most_profitable": {
+   "equal": 0.22,
+   "both": 0.22
+  },
+  "promise_cost_pct": 6.4,
+  "curve": [
+   {
+    "cutoff": 0.04,
+    "equal": 8598607.950856037,
+    "seasonal": 10077170.678080326,
+    "loans_equal": 1628,
+    "loans_seasonal": 1751
+   },
+   {
+    "cutoff": 0.06,
+    "equal": 10939034.091888964,
+    "seasonal": 12579211.363547154,
+    "loans_equal": 1916,
+    "loans_seasonal": 2014
+   },
+   {
+    "cutoff": 0.08,
+    "equal": 12921566.087962072,
+    "seasonal": 14431677.77824882,
+    "loans_equal": 2118,
+    "loans_seasonal": 2195
+   },
+   {
+    "cutoff": 0.1,
+    "equal": 14221829.908543523,
+    "seasonal": 15631106.338216204,
+    "loans_equal": 2248,
+    "loans_seasonal": 2305
+   },
+   {
+    "cutoff": 0.12,
+    "equal": 15004794.166546943,
+    "seasonal": 16114340.106776383,
+    "loans_equal": 2377,
+    "loans_seasonal": 2424
+   },
+   {
+    "cutoff": 0.14,
+    "equal": 15691864.223761115,
+    "seasonal": 16645771.949853975,
+    "loans_equal": 2480,
+    "loans_seasonal": 2515
+   },
+   {
+    "cutoff": 0.16,
+    "equal": 16196954.627746876,
+    "seasonal": 16961548.38593546,
+    "loans_equal": 2587,
+    "loans_seasonal": 2608
+   },
+   {
+    "cutoff": 0.18,
+    "equal": 16331297.639127731,
+    "seasonal": 17041656.88770492,
+    "loans_equal": 2651,
+    "loans_seasonal": 2668
+   },
+   {
+    "cutoff": 0.2,
+    "equal": 16558131.248863984,
+    "seasonal": 17206197.194103874,
+    "loans_equal": 2697,
+    "loans_seasonal": 2710
+   },
+   {
+    "cutoff": 0.22,
+    "equal": 16740537.887697715,
+    "seasonal": 17228850.6493143,
+    "loans_equal": 2746,
+    "loans_seasonal": 2753
+   },
+   {
+    "cutoff": 0.24,
+    "equal": 16504714.540147768,
+    "seasonal": 16957300.51784926,
+    "loans_equal": 2775,
+    "loans_seasonal": 2781
+   },
+   {
+    "cutoff": 0.26,
+    "equal": 16580732.125386825,
+    "seasonal": 16907620.30617393,
+    "loans_equal": 2802,
+    "loans_seasonal": 2804
+   },
+   {
+    "cutoff": 0.28,
+    "equal": 16107651.92210558,
+    "seasonal": 16556542.627631163,
+    "loans_equal": 2833,
+    "loans_seasonal": 2834
+   },
+   {
+    "cutoff": 0.3,
+    "equal": 15805272.020728163,
+    "seasonal": 16238103.865267418,
+    "loans_equal": 2860,
+    "loans_seasonal": 2861
+   },
+   {
+    "cutoff": 0.32,
+    "equal": 15883540.016536321,
+    "seasonal": 16291234.848145433,
+    "loans_equal": 2887,
+    "loans_seasonal": 2887
+   },
+   {
+    "cutoff": 0.34,
+    "equal": 15722165.570011782,
+    "seasonal": 15954584.282633144,
+    "loans_equal": 2914,
+    "loans_seasonal": 2915
+   },
+   {
+    "cutoff": 0.36,
+    "equal": 15497670.621736787,
+    "seasonal": 15691939.040729713,
+    "loans_equal": 2933,
+    "loans_seasonal": 2934
+   },
+   {
+    "cutoff": 0.38,
+    "equal": 15046093.549712338,
+    "seasonal": 15227172.299928365,
+    "loans_equal": 2944,
+    "loans_seasonal": 2945
+   },
+   {
+    "cutoff": 0.4,
+    "equal": 14605899.760435715,
+    "seasonal": 14772129.552310873,
+    "loans_equal": 2965,
+    "loans_seasonal": 2966
+   }
+  ],
+  "test": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3486,
+     "lent": 729655000.0,
+     "profit": 18278158.747141123,
+     "defaults": 582,
+     "default_pct": 16.7,
+     "sound_served_pct": 62.8
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1657,
+     "lent": 349215000.0,
+     "profit": 7816357.69630355,
+     "defaults": 340,
+     "default_pct": 20.5,
+     "sound_served_pct": 57.5
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1829,
+     "lent": 380440000.0,
+     "profit": 10461801.050837573,
+     "defaults": 242,
+     "default_pct": 13.2,
+     "sound_served_pct": 68.2
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3938,
+     "lent": 903695000.0,
+     "profit": 28085915.474641286,
+     "defaults": 447,
+     "default_pct": 11.4,
+     "sound_served_pct": 73.5
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1921,
+     "lent": 402625000.0,
+     "profit": 13001389.806898504,
+     "defaults": 245,
+     "default_pct": 12.8,
+     "sound_served_pct": 69.7
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 2017,
+     "lent": 501070000.0,
+     "profit": 15084525.667742783,
+     "defaults": 202,
+     "default_pct": 10.0,
+     "sound_served_pct": 77.3
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3879,
+     "lent": 884785000.0,
+     "profit": 28455546.106757563,
+     "defaults": 382,
+     "default_pct": 9.8,
+     "sound_served_pct": 72.6
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1898,
+     "lent": 401205000.0,
+     "profit": 13240223.97083026,
+     "defaults": 201,
+     "default_pct": 10.6,
+     "sound_served_pct": 69.0
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1981,
+     "lent": 483580000.0,
+     "profit": 15215322.135927305,
+     "defaults": 181,
+     "default_pct": 9.1,
+     "sound_served_pct": 76.2
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4091,
+     "lent": 960430000.0,
+     "profit": 31011996.439698786,
+     "defaults": 415,
+     "default_pct": 10.1,
+     "sound_served_pct": 75.4
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 2105,
+     "lent": 475490000.0,
+     "profit": 15845318.175606027,
+     "defaults": 228,
+     "default_pct": 10.8,
+     "sound_served_pct": 74.5
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1986,
+     "lent": 484940000.0,
+     "profit": 15166678.26409276,
+     "defaults": 187,
+     "default_pct": 9.4,
+     "sound_served_pct": 76.4
+    }
+   }
+  },
+  "late_season": {
+   "1 month late": {
+    "loans": 596,
+    "equal_pct": 14.9,
+    "shaped_pct": 12.8,
+    "helped": 34,
+    "hurt": 21
+   },
+   "2 months late": {
+    "loans": 596,
+    "equal_pct": 17.6,
+    "shaped_pct": 22.8,
+    "helped": 13,
+    "hurt": 44
+   },
+   "3 months late": {
+    "loans": 596,
+    "equal_pct": 18.8,
+    "shaped_pct": 27.5,
+    "helped": 5,
+    "hurt": 57
+   }
+  },
+  "same_loan": {
+   "normal": {
+    "all": {
+     "loans": 596,
+     "equal_pct": 14.3,
+     "shaped_pct": 5.5,
+     "helped": 52,
+     "hurt": 0
+    },
+    "spenders": {
+     "loans": 131,
+     "equal_pct": 16.8,
+     "shaped_pct": 6.9,
+     "helped": 13,
+     "hurt": 0
+    },
+    "savers": {
+     "loans": 215,
+     "equal_pct": 4.7,
+     "shaped_pct": 2.3,
+     "helped": 5,
+     "hurt": 0
+    }
+   },
+   "bad_year": {
+    "all": {
+     "loans": 596,
+     "equal_pct": 23.0,
+     "shaped_pct": 12.4,
+     "helped": 73,
+     "hurt": 10
+    },
+    "spenders": {
+     "loans": 131,
+     "equal_pct": 26.7,
+     "shaped_pct": 13.7,
+     "helped": 20,
+     "hurt": 3
+    },
+    "savers": {
+     "loans": 215,
+     "equal_pct": 13.5,
+     "shaped_pct": 8.4,
+     "helped": 14,
+     "hurt": 3
+    }
+   }
+  },
+  "late_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3486,
+     "lent": 729655000.0,
+     "profit": 18025326.4721457,
+     "defaults": 616,
+     "default_pct": 17.7,
+     "sound_served_pct": 62.9
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1657,
+     "lent": 349215000.0,
+     "profit": 7608055.867082075,
+     "defaults": 381,
+     "default_pct": 23.0,
+     "sound_served_pct": 57.5
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1829,
+     "lent": 380440000.0,
+     "profit": 10417270.605063623,
+     "defaults": 235,
+     "default_pct": 12.8,
+     "sound_served_pct": 68.2
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3938,
+     "lent": 903695000.0,
+     "profit": 27569884.938641697,
+     "defaults": 495,
+     "default_pct": 12.6,
+     "sound_served_pct": 73.7
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1921,
+     "lent": 402625000.0,
+     "profit": 12585683.11814101,
+     "defaults": 292,
+     "default_pct": 15.2,
+     "sound_served_pct": 70.2
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 2017,
+     "lent": 501070000.0,
+     "profit": 14984201.820500683,
+     "defaults": 203,
+     "default_pct": 10.1,
+     "sound_served_pct": 77.1
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3879,
+     "lent": 884785000.0,
+     "profit": 25304177.379878312,
+     "defaults": 519,
+     "default_pct": 13.4,
+     "sound_served_pct": 72.7
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1898,
+     "lent": 401205000.0,
+     "profit": 10415333.905616306,
+     "defaults": 335,
+     "default_pct": 17.7,
+     "sound_served_pct": 69.3
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1981,
+     "lent": 483580000.0,
+     "profit": 14888843.474262008,
+     "defaults": 184,
+     "default_pct": 9.3,
+     "sound_served_pct": 76.1
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4091,
+     "lent": 960430000.0,
+     "profit": 23090882.07878148,
+     "defaults": 716,
+     "default_pct": 17.5,
+     "sound_served_pct": 75.4
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 2105,
+     "lent": 475490000.0,
+     "profit": 8277690.271042459,
+     "defaults": 527,
+     "default_pct": 25.0,
+     "sound_served_pct": 74.6
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1986,
+     "lent": 484940000.0,
+     "profit": 14813191.807739023,
+     "defaults": 189,
+     "default_pct": 9.5,
+     "sound_served_pct": 76.2
+    }
+   }
+  },
+  "bad_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3486,
+     "lent": 729655000.0,
+     "profit": 8394128.75503146,
+     "defaults": 870,
+     "default_pct": 25.0,
+     "sound_served_pct": 63.8
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1657,
+     "lent": 349215000.0,
+     "profit": 2348498.702185386,
+     "defaults": 500,
+     "default_pct": 30.2,
+     "sound_served_pct": 58.5
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1829,
+     "lent": 380440000.0,
+     "profit": 6045630.052846076,
+     "defaults": 370,
+     "default_pct": 20.2,
+     "sound_served_pct": 69.1
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3938,
+     "lent": 903695000.0,
+     "profit": 14158948.977664163,
+     "defaults": 783,
+     "default_pct": 19.9,
+     "sound_served_pct": 75.2
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1921,
+     "lent": 402625000.0,
+     "profit": 8506005.679896433,
+     "defaults": 430,
+     "default_pct": 22.4,
+     "sound_served_pct": 71.6
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 2017,
+     "lent": 501070000.0,
+     "profit": 5652943.297767732,
+     "defaults": 353,
+     "default_pct": 17.5,
+     "sound_served_pct": 78.7
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3879,
+     "lent": 884785000.0,
+     "profit": 15456059.260417748,
+     "defaults": 684,
+     "default_pct": 17.6,
+     "sound_served_pct": 74.3
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 1898,
+     "lent": 401205000.0,
+     "profit": 8595764.909980435,
+     "defaults": 356,
+     "default_pct": 18.8,
+     "sound_served_pct": 70.8
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1981,
+     "lent": 483580000.0,
+     "profit": 6860294.350437313,
+     "defaults": 328,
+     "default_pct": 16.6,
+     "sound_served_pct": 77.8
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4091,
+     "lent": 960430000.0,
+     "profit": 17318041.44300145,
+     "defaults": 726,
+     "default_pct": 17.7,
+     "sound_served_pct": 77.0
+    },
+    "seasonal": {
+     "applicants": 3173,
+     "loans": 2105,
+     "lent": 475490000.0,
+     "profit": 10588448.751955546,
+     "defaults": 394,
+     "default_pct": 18.7,
+     "sound_served_pct": 76.0
+    },
+    "steady": {
+     "applicants": 2827,
+     "loans": 1986,
+     "lent": 484940000.0,
+     "profit": 6729592.691045901,
+     "defaults": 332,
+     "default_pct": 16.7,
+     "sound_served_pct": 77.9
+    }
+   }
+  }
+ },
+ {
+  "seed": 45,
+  "sizes": [
+   8000,
+   4000,
+   6000
+  ],
+  "pilot_default_pct": 25.6,
+  "validation": {
+   "Scorecard": {
+    "auc": 0.8696,
+    "log_loss": 0.3841,
+    "brier": 0.1204,
+    "said": [
+     0.0103,
+     0.0324,
+     0.0629,
+     0.1104,
+     0.1893,
+     0.3196,
+     0.5243,
+     0.8147
+    ],
+    "seen": [
+     0.018,
+     0.028,
+     0.072,
+     0.146,
+     0.172,
+     0.3,
+     0.562,
+     0.83
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8731,
+    "log_loss": 0.3802,
+    "brier": 0.1192,
+    "said": [
+     0.0062,
+     0.022,
+     0.0487,
+     0.0967,
+     0.1847,
+     0.3197,
+     0.5358,
+     0.8415
+    ],
+    "seen": [
+     0.014,
+     0.03,
+     0.058,
+     0.15,
+     0.174,
+     0.318,
+     0.546,
+     0.838
+    ]
+   }
+  },
+  "test_quality": {
+   "Scorecard": {
+    "auc": 0.8661,
+    "log_loss": 0.388,
+    "brier": 0.1244,
+    "said": [
+     0.0098,
+     0.0302,
+     0.0618,
+     0.1091,
+     0.1862,
+     0.3102,
+     0.5124,
+     0.8122
+    ],
+    "seen": [
+     0.0093,
+     0.0253,
+     0.0707,
+     0.124,
+     0.2107,
+     0.332,
+     0.5253,
+     0.7987
+    ]
+   },
+   "Boosted trees": {
+    "auc": 0.8732,
+    "log_loss": 0.3784,
+    "brier": 0.1216,
+    "said": [
+     0.0059,
+     0.0203,
+     0.047,
+     0.0984,
+     0.1823,
+     0.3162,
+     0.5337,
+     0.8357
+    ],
+    "seen": [
+     0.0027,
+     0.0227,
+     0.0573,
+     0.124,
+     0.22,
+     0.3413,
+     0.5227,
+     0.8053
+    ]
+   }
+  },
+  "weights": {
+   "loan_size": 1.37,
+   "misfit": 0.27,
+   "weak_season": 0.171,
+   "buffer": -0.606,
+   "low_days": 0.226,
+   "returns_12m": 0.125,
+   "old_debt": 0.093,
+   "growth": -0.286,
+   "buyer_share": 0.861,
+   "gst_gap": 0.03,
+   "circular": 0.125
+  },
+  "rule": [
+   0.5,
+   0.8,
+   0
+  ],
+  "cutoffs": {
+   "equal": 0.18,
+   "both": 0.18
+  },
+  "most_profitable": {
+   "equal": 0.2,
+   "both": 0.2
+  },
+  "promise_cost_pct": 4.2,
+  "curve": [
+   {
+    "cutoff": 0.04,
+    "equal": 9328777.307134693,
+    "seasonal": 10862825.37826905,
+    "loans_equal": 1711,
+    "loans_seasonal": 1819
+   },
+   {
+    "cutoff": 0.06,
+    "equal": 12006299.149115318,
+    "seasonal": 13671115.641364485,
+    "loans_equal": 1999,
+    "loans_seasonal": 2089
+   },
+   {
+    "cutoff": 0.08,
+    "equal": 14234253.204229627,
+    "seasonal": 15506139.71862211,
+    "loans_equal": 2197,
+    "loans_seasonal": 2242
+   },
+   {
+    "cutoff": 0.1,
+    "equal": 15679541.659840796,
+    "seasonal": 16389180.339196557,
+    "loans_equal": 2341,
+    "loans_seasonal": 2371
+   },
+   {
+    "cutoff": 0.12,
+    "equal": 16707385.808121137,
+    "seasonal": 17272634.762311872,
+    "loans_equal": 2435,
+    "loans_seasonal": 2461
+   },
+   {
+    "cutoff": 0.14,
+    "equal": 17639138.190993812,
+    "seasonal": 18063735.08488317,
+    "loans_equal": 2515,
+    "loans_seasonal": 2534
+   },
+   {
+    "cutoff": 0.16,
+    "equal": 17852984.842275877,
+    "seasonal": 18349889.73287843,
+    "loans_equal": 2598,
+    "loans_seasonal": 2613
+   },
+   {
+    "cutoff": 0.18,
+    "equal": 18427412.26358792,
+    "seasonal": 18844208.67727132,
+    "loans_equal": 2638,
+    "loans_seasonal": 2646
+   },
+   {
+    "cutoff": 0.2,
+    "equal": 18603486.727216795,
+    "seasonal": 18974893.057984635,
+    "loans_equal": 2685,
+    "loans_seasonal": 2691
+   },
+   {
+    "cutoff": 0.22,
+    "equal": 18467604.398871038,
+    "seasonal": 18774074.215146206,
+    "loans_equal": 2710,
+    "loans_seasonal": 2714
+   },
+   {
+    "cutoff": 0.24,
+    "equal": 18510445.66184627,
+    "seasonal": 18784912.13316696,
+    "loans_equal": 2741,
+    "loans_seasonal": 2745
+   },
+   {
+    "cutoff": 0.26,
+    "equal": 18578510.651378848,
+    "seasonal": 18802460.79333505,
+    "loans_equal": 2774,
+    "loans_seasonal": 2776
+   },
+   {
+    "cutoff": 0.28,
+    "equal": 17836746.765395164,
+    "seasonal": 18028547.31418139,
+    "loans_equal": 2800,
+    "loans_seasonal": 2802
+   },
+   {
+    "cutoff": 0.3,
+    "equal": 17607173.803121567,
+    "seasonal": 17950006.772274885,
+    "loans_equal": 2831,
+    "loans_seasonal": 2833
+   },
+   {
+    "cutoff": 0.32,
+    "equal": 17550020.633221187,
+    "seasonal": 17805842.900458876,
+    "loans_equal": 2852,
+    "loans_seasonal": 2853
+   },
+   {
+    "cutoff": 0.34,
+    "equal": 17402647.74641741,
+    "seasonal": 17656461.478316564,
+    "loans_equal": 2871,
+    "loans_seasonal": 2871
+   },
+   {
+    "cutoff": 0.36,
+    "equal": 17227964.15583161,
+    "seasonal": 17419245.481727913,
+    "loans_equal": 2887,
+    "loans_seasonal": 2887
+   },
+   {
+    "cutoff": 0.38,
+    "equal": 17181219.00367902,
+    "seasonal": 17312689.690032385,
+    "loans_equal": 2902,
+    "loans_seasonal": 2902
+   },
+   {
+    "cutoff": 0.4,
+    "equal": 16867607.601489656,
+    "seasonal": 17033882.723002285,
+    "loans_equal": 2916,
+    "loans_seasonal": 2916
+   }
+  ],
+  "test": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 838695000.0,
+     "profit": 18040931.606230922,
+     "defaults": 869,
+     "default_pct": 21.2,
+     "sound_served_pct": 71.0
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2153,
+     "lent": 443220000.0,
+     "profit": 7547473.117773604,
+     "defaults": 584,
+     "default_pct": 27.1,
+     "sound_served_pct": 71.9
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 1949,
+     "lent": 395475000.0,
+     "profit": 10493458.488457318,
+     "defaults": 285,
+     "default_pct": 14.6,
+     "sound_served_pct": 70.2
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3968,
+     "lent": 895400000.0,
+     "profit": 26998937.75674296,
+     "defaults": 476,
+     "default_pct": 12.0,
+     "sound_served_pct": 73.7
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1924,
+     "lent": 404585000.0,
+     "profit": 10984015.160155628,
+     "defaults": 305,
+     "default_pct": 15.9,
+     "sound_served_pct": 70.0
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 490815000.0,
+     "profit": 16014922.596587334,
+     "defaults": 171,
+     "default_pct": 8.4,
+     "sound_served_pct": 77.2
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3979,
+     "lent": 905060000.0,
+     "profit": 28298230.800050527,
+     "defaults": 442,
+     "default_pct": 11.1,
+     "sound_served_pct": 73.8
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1935,
+     "lent": 413975000.0,
+     "profit": 12258327.304026596,
+     "defaults": 271,
+     "default_pct": 14.0,
+     "sound_served_pct": 70.3
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 491085000.0,
+     "profit": 16039903.49602393,
+     "defaults": 171,
+     "default_pct": 8.4,
+     "sound_served_pct": 77.2
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4147,
+     "lent": 969600000.0,
+     "profit": 29678043.632051364,
+     "defaults": 430,
+     "default_pct": 10.4,
+     "sound_served_pct": 75.8
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2101,
+     "lent": 477835000.0,
+     "profit": 13729253.377328487,
+     "defaults": 259,
+     "default_pct": 12.3,
+     "sound_served_pct": 74.3
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2046,
+     "lent": 491765000.0,
+     "profit": 15948790.254722876,
+     "defaults": 171,
+     "default_pct": 8.4,
+     "sound_served_pct": 77.3
+    }
+   }
+  },
+  "late_season": {
+   "1 month late": {
+    "loans": 534,
+    "equal_pct": 19.5,
+    "shaped_pct": 16.1,
+    "helped": 32,
+    "hurt": 14
+   },
+   "2 months late": {
+    "loans": 534,
+    "equal_pct": 19.9,
+    "shaped_pct": 24.2,
+    "helped": 10,
+    "hurt": 33
+   },
+   "3 months late": {
+    "loans": 534,
+    "equal_pct": 19.7,
+    "shaped_pct": 27.5,
+    "helped": 4,
+    "hurt": 46
+   }
+  },
+  "same_loan": {
+   "normal": {
+    "all": {
+     "loans": 534,
+     "equal_pct": 16.7,
+     "shaped_pct": 6.9,
+     "helped": 58,
+     "hurt": 6
+    },
+    "spenders": {
+     "loans": 93,
+     "equal_pct": 22.6,
+     "shaped_pct": 10.8,
+     "helped": 11,
+     "hurt": 0
+    },
+    "savers": {
+     "loans": 213,
+     "equal_pct": 8.5,
+     "shaped_pct": 3.3,
+     "helped": 14,
+     "hurt": 3
+    }
+   },
+   "bad_year": {
+    "all": {
+     "loans": 534,
+     "equal_pct": 24.7,
+     "shaped_pct": 14.2,
+     "helped": 63,
+     "hurt": 7
+    },
+    "spenders": {
+     "loans": 93,
+     "equal_pct": 30.1,
+     "shaped_pct": 16.1,
+     "helped": 14,
+     "hurt": 1
+    },
+    "savers": {
+     "loans": 213,
+     "equal_pct": 12.7,
+     "shaped_pct": 6.6,
+     "helped": 16,
+     "hurt": 3
+    }
+   }
+  },
+  "late_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 838695000.0,
+     "profit": 17996945.828923084,
+     "defaults": 939,
+     "default_pct": 22.9,
+     "sound_served_pct": 70.8
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2153,
+     "lent": 443220000.0,
+     "profit": 7642673.237384241,
+     "defaults": 648,
+     "default_pct": 30.1,
+     "sound_served_pct": 71.5
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 1949,
+     "lent": 395475000.0,
+     "profit": 10354272.591538845,
+     "defaults": 291,
+     "default_pct": 14.9,
+     "sound_served_pct": 70.2
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3968,
+     "lent": 895400000.0,
+     "profit": 26383271.20636248,
+     "defaults": 544,
+     "default_pct": 13.7,
+     "sound_served_pct": 73.6
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1924,
+     "lent": 404585000.0,
+     "profit": 10689931.558011808,
+     "defaults": 374,
+     "default_pct": 19.4,
+     "sound_served_pct": 69.9
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 490815000.0,
+     "profit": 15693339.648350678,
+     "defaults": 170,
+     "default_pct": 8.3,
+     "sound_served_pct": 77.2
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3979,
+     "lent": 905060000.0,
+     "profit": 25247118.00925064,
+     "defaults": 582,
+     "default_pct": 14.6,
+     "sound_served_pct": 73.8
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1935,
+     "lent": 413975000.0,
+     "profit": 9528797.461463371,
+     "defaults": 412,
+     "default_pct": 21.3,
+     "sound_served_pct": 70.2
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 491085000.0,
+     "profit": 15718320.547787271,
+     "defaults": 170,
+     "default_pct": 8.3,
+     "sound_served_pct": 77.2
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4147,
+     "lent": 969600000.0,
+     "profit": 19319215.97383534,
+     "defaults": 747,
+     "default_pct": 18.0,
+     "sound_served_pct": 75.9
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2101,
+     "lent": 477835000.0,
+     "profit": 3680358.934564084,
+     "defaults": 577,
+     "default_pct": 27.5,
+     "sound_served_pct": 74.4
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2046,
+     "lent": 491765000.0,
+     "profit": 15638857.039271258,
+     "defaults": 170,
+     "default_pct": 8.3,
+     "sound_served_pct": 77.3
+    }
+   }
+  },
+  "bad_year": {
+   "Simple rules": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4102,
+     "lent": 838695000.0,
+     "profit": 5843387.637172632,
+     "defaults": 1195,
+     "default_pct": 29.1,
+     "sound_served_pct": 72.2
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2153,
+     "lent": 443220000.0,
+     "profit": 332184.41994363477,
+     "defaults": 780,
+     "default_pct": 36.2,
+     "sound_served_pct": 72.7
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 1949,
+     "lent": 395475000.0,
+     "profit": 5511203.2172289975,
+     "defaults": 415,
+     "default_pct": 21.3,
+     "sound_served_pct": 71.6
+    }
+   },
+   "Model, equal instalments": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3968,
+     "lent": 895400000.0,
+     "profit": 10251992.228605043,
+     "defaults": 846,
+     "default_pct": 21.3,
+     "sound_served_pct": 75.3
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1924,
+     "lent": 404585000.0,
+     "profit": 4767143.75469072,
+     "defaults": 506,
+     "default_pct": 26.3,
+     "sound_served_pct": 71.6
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 490815000.0,
+     "profit": 5484848.473914323,
+     "defaults": 340,
+     "default_pct": 16.6,
+     "sound_served_pct": 78.6
+    }
+   },
+   "Model, seasonal plans too": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 3979,
+     "lent": 905060000.0,
+     "profit": 11290475.678311713,
+     "defaults": 806,
+     "default_pct": 20.3,
+     "sound_served_pct": 75.4
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 1935,
+     "lent": 413975000.0,
+     "profit": 5788149.15462523,
+     "defaults": 466,
+     "default_pct": 24.1,
+     "sound_served_pct": 71.9
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2044,
+     "lent": 491085000.0,
+     "profit": 5502326.523686481,
+     "defaults": 340,
+     "default_pct": 16.6,
+     "sound_served_pct": 78.6
+    }
+   },
+   "Seasonal plans, no late-season check": {
+    "everyone": {
+     "applicants": 6000,
+     "loans": 4147,
+     "lent": 969600000.0,
+     "profit": 11066984.843929417,
+     "defaults": 789,
+     "default_pct": 19.0,
+     "sound_served_pct": 77.2
+    },
+    "seasonal": {
+     "applicants": 3139,
+     "loans": 2101,
+     "lent": 477835000.0,
+     "profit": 5648781.831574992,
+     "defaults": 448,
+     "default_pct": 21.3,
+     "sound_served_pct": 75.7
+    },
+    "steady": {
+     "applicants": 2861,
+     "loans": 2046,
+     "lent": 491765000.0,
+     "profit": 5418203.012354426,
+     "defaults": 341,
+     "default_pct": 16.7,
+     "sound_served_pct": 78.7
+    }
+   }
+  }
+ }
+]
